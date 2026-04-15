@@ -1,2 +1,2 @@
 # Overseas-Drama-Metadata-Analysis
-Some learning skills
+Some learning skills for overseas drama
